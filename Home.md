@@ -9,9 +9,37 @@ Welcome to the BattleShip wiki!
 # 2. Overview of Gameplay
 There are 2 players in the game. The aim is to sink all of the enemy ships. The ships are positioned by the player. The positions of the enemy ships are hidden. It’s a classic board game. The platform this solution will be used on is a PC such as desktop and laptops. The visual appearance of the game will be in a 2D design. The size of the board will be 10x10. It will be designed digitally. There will be sound effects in the game such as hit shot, miss shot, destroying the whole ship, background music in the main menu and also arena menu.
 
-# 3. Game Screens and Overflow
+# 3. Game Screens and Overflow / 4. User Interface
 
-# 4. User Interface
+Upon Startup the user should be greeted with this screen, this does nothing:
+
+[[src/splashscreen.png]]
+
+Then as the game loads past the intro, you should be greeted with this screen. You have the option of clicking the play button which will launch the game, the options button which will launch the options menu so you can edit settings, the highscore button which will display a page listing the current highscores or a credits page which will show the people who made the game:
+
+[[src/homemenu.png]]
+
+If you decide to select the play button, you will start the game. It should look a little like this:
+
+[[src/Start.png]]
+
+By clicking on a tile you will 'activate' it, which will, if no battleships are on the tile will make a large X on the tile indicating no battleships are on that location. You cannot click this tile again. This counts as a turn.
+ 
+If there is a battleship in that tile, it will show an 'explosion' which will count as a turn.
+
+[[src/ingame.png]]
+
+Alternatively from the menu you can select the options button and be redirected to the options page.
+
+[[src/options.png]]
+
+Or the Highscore page:
+
+[[src/highscore.png]]
+
+Or the credits page:
+
+[[src/credits.png]]
 
 # 5. Gameplay
 
