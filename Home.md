@@ -66,17 +66,3 @@ The objective of the game is to sink all of your opponent’s battleships and yo
 * Miss sound
 * Destroyed whole ship sound
 * Winner/Loser Announcement
-
-
-
-
--Story
--Characters
--Level/environment design
--Gameplay
--Art
--Sound and Music
--User Interface, Game Controls
--Accessibility
-
---blah
