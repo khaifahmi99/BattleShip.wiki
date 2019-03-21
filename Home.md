@@ -42,6 +42,7 @@ Or the credits page:
 [[src/credits.png]]
 
 # 5. Gameplay
+The objective of the game is to sink all of your opponent’s battleships and you do this by hitting all segments on each of their ships. At the beginning of the game each player will get to place all 4 of their ships on their 10 x 10 board, these have to be placed horizontally or vertically and cannot overlap but other than that there is no restrictions on where the ships can be placed on there grid. The game is turned based meaning each player will get to guess one space on their opponent’s board and find out if they hit a battleship or missed them all. Players will mark out where they fire each of their shots to avoid shooting in the same spot again and to help aid where other segments of ships could be. Players will alternate turns repeat this process until one player has sunk all 4 of their opponent’s ships and then they will be classed as the winner.
 
 # 6. Assets
 ## Visuals
