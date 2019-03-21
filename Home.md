@@ -35,7 +35,7 @@ Alternatively from the menu you can select the options button and be redirected 
 
 Or the Highscore page:
 
-[[src/highscore.png]]
+[[src/high-score.png]]
 
 Or the credits page:
 
