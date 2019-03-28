@@ -5,3 +5,6 @@ When entering the 3 initials for a high score in the menu when you finish a leve
 **Bug 2:**
 Upon launch using git and ./run, program shows the error "Unable to locate C:\users\jonhdoe\documents\battleship\bin\Debug\Resources\sounds\siren.wav sound effect file at C:\users\johndoe\documents\battleship\bin\Debug\Resources\sounds\C:\users\johndoe\documents\battleship\bin\Debug\Resources\sounds\siren.wav"
 
+
+**Bug 3:** 
+When placing the battleships on the field, the ship position is +3 units extra on the y-axis from the mouse click.
