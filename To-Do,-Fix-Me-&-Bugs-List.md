@@ -1,16 +1,16 @@
-To Do, Fix Me & Bugs List# 
+# To Do, Fix Me & Bugs List
 
-Fix Me## 
+## Fix Me
 File: UtilityFunction.vb
 Fix explosion instead of splash in Public Sub AddExplosion
 
 File: MenuController.vb
 Fix AI Option in Private Sub PerformSetupMenuAction 
 
-To Do## 
+## To Do
 In the deployment being able to rotate the ships.
 
-Bugs### 
+## Bugs 
 * In the deployment screen where you place the ships according to your wish. The placements of the ship don’t work as planned. The ship is placed y-axis down.
 * The right and top buttons don’t work accordingly.
 * Up Arrow button in deployment isn’t highlighted when clicked.
