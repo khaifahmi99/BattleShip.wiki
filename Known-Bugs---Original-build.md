@@ -8,3 +8,6 @@ Upon launch using git and ./run, program shows the error "Unable to locate C:\us
 
 **Bug 3:** 
 When placing the battleships on the field, the ship position is +3 units extra on the y-axis from the mouse click.
+
+**Bug 4:**
+The shots counter increments every time the user clicks already shot square. 
