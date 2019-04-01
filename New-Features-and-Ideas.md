@@ -4,5 +4,7 @@
 
 * Add a settings menu with more options - Sound settings, Resolution settings, Speed settings, Amount of ships, etc.
 
+* Graphic Addition - Once the whole ship is destroyed, the squares have explosion/fire type icon to indicate the whole ship has been destroyed instead of just red square.
+
 * [feature/idea]
 [description]
