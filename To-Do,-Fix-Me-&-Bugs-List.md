@@ -11,8 +11,8 @@ To Do##
 In the deployment being able to rotate the ships.
 
 Bugs### 
-* In the deployment screen where you place the ships according to your wish. The placements of ship don’t work as planned. The ship is placed y-axis down.
+* In the deployment screen where you place the ships according to your wish. The placements of the ship don’t work as planned. The ship is placed y-axis down.
 * The right and top buttons don’t work accordingly.
 * Up Arrow button in deployment isn’t highlighted when clicked.
 * In GameResources.vb siren.wav is called but there no such file in resources.
-* The square that’s already been hit and user clicking on the square increments the shots count.
+* The square that’s already been hit and the user clicking on the square increments the shots count.
