@@ -1,5 +1,3 @@
-# To Do, Fix Me & Bugs List
-
 ## Fix Me
 File: UtilityFunction.vb
 Fix explosion instead of splash in Public Sub AddExplosion
