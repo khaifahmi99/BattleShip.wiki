@@ -11,3 +11,5 @@ When placing the battleships on the field, the ship position is +3 units extra o
 
 **Bug 4:**
 The shots counter increments every time the user clicks already shot square. 
+
+**Bug 5:**
