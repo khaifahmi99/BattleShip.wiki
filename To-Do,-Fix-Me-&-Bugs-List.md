@@ -1,6 +1,7 @@
 ## Fix Me
 File: UtilityFunction.vb - 
-Fix explosion instead of splash in Public Sub AddExplosion
+* Fix explosion instead of splash in Public Sub AddExplosion
+* Uncomment line of code on line 121 (DrawCustomField)
 
 File: MenuController.vb - 
 Fix AI Option in Private Sub PerformSetupMenuAction 
