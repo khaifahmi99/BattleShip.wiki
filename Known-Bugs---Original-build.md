@@ -17,4 +17,4 @@ If you use the radom button when assigning your battleships and you have either 
 
 **Bug 6:**
 When playing the game there were no unhit side by side squares left yet the two by one ship hadn't been sunk. The 4x1 and 1x1 ship were sunk right next to each other. So the error could be two overlapping ships, a ship missing, or a ship partially on the board partially off the board.
-[[]]
+[[src/Bug6]]
